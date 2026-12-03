@@ -6,10 +6,23 @@
       "entry_price": 154.73500061035156,
       "target_price": 199.0714769744873,
       "entry_time": "2026-10-15T17:38:36.542583+00:00"
+    },
+    "AMD:macd_trend": {
+      "symbol": "AMD",
+      "strategy": "macd_trend",
+      "entry_price": 476.70001220703125,
+      "target_price": 533.1570303344727,
+      "entry_time": "2026-12-03T15:40:09.165665+00:00"
+    },
+    "TSLA:orb": {
+      "symbol": "TSLA",
+      "strategy": "orb",
+      "entry_price": 425.2650146484375,
+      "entry_time": "2026-12-03T15:40:10.283070+00:00"
     }
   },
   "orb_entered_date": {
-    "TSLA": "2026-11-12"
+    "TSLA": "2026-12-03"
   },
-  "last_run": "2026-11-20T15:56:41.056897-05:00"
+  "last_run": "2026-12-03T10:40:08.166725-05:00"
 }
