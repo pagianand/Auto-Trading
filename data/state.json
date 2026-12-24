@@ -13,16 +13,10 @@
       "entry_price": 476.70001220703125,
       "target_price": 533.1570303344727,
       "entry_time": "2026-12-03T15:40:09.165665+00:00"
-    },
-    "AMD:vwap_meanrev": {
-      "symbol": "AMD",
-      "strategy": "vwap_meanrev",
-      "entry_price": 481.1199951171875,
-      "entry_time": "2026-12-24T19:25:52.422346+00:00"
     }
   },
   "orb_entered_date": {
     "TSLA": "2026-12-23"
   },
-  "last_run": "2026-12-24T14:25:51.633496-05:00"
+  "last_run": "2026-12-24T18:41:07.913672-05:00"
 }
